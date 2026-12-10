@@ -1,0 +1,14 @@
+* text=auto
+
+# Windows 脚本保持 CRLF
+*.ps1 text eol=crlf
+*.vbs text eol=crlf
+*.cmd text eol=crlf
+
+*.cs  text eol=crlf
+
+*.md  text eol=lf
+*.py  text eol=lf
+
+*.ico binary
+*.png binary
