@@ -3,8 +3,9 @@ CursorLock.log
 CursorLock.log.old
 _tmp_icons/
 
-# 编译产物
+# 编译产物与打包
 CursorLock.exe
+*.zip
 src/obj/
 src/bin/
 

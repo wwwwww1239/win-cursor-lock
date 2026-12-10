@@ -1,12 +1,12 @@
-<img src="icon.png" width="88" align="right" alt="CursorLock icon">
-
 # CursorLock
 
-把鼠标锁在某一块显示器里，**两块屏都正常亮着**。为「全屏游戏里鼠标甩到副屏 / 点击最左边却点到了副屏上的软件」这类问题写的。
+<img src="icon.png" width="88" align="right" alt="CursorLock icon">
 
-免安装、无依赖：一个 PowerShell 托盘程序，运行时在内存里编译一小段 C#，只调用几个 User32 函数。不写注册表、不联网、不装驱动。
+**本意就是为了接多屏时防止鼠标飞到副屏去**，同时让**所有屏幕都正常亮着**。专为「全屏游戏里鼠标甩到副屏 / 点击屏幕边缘却误点到副屏软件」这类场景而写。
 
-> English: A tray app that keeps the mouse cursor on one monitor while **all monitors stay on**. Written for the "cursor slips to the second screen during fullscreen games" problem. No install, no dependencies, no drivers. It hooks `WH_MOUSE_LL` and **swallows** out-of-bounds moves instead of correcting them afterwards, which is why fast flicks cannot escape.
+免安装、无依赖：直接运行编译好的 `CursorLock.exe`（也提供纯 PowerShell 脚本版），只调用几个 Win32 User32 API，不联网、不装驱动、不改系统文件。
+
+> English: A lightweight Windows tray app that keeps the mouse cursor on one monitor while **all monitors stay on**—built to stop the cursor from flying onto secondary displays during fullscreen games or edge clicks. No install, no dependencies, no drivers. It hooks `WH_MOUSE_LL` and **swallows** out-of-bounds moves instead of correcting them afterwards, which is why fast flicks cannot escape.
 
 ## 为什么不用现成的
 
